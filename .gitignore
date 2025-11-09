@@ -1,0 +1,61 @@
+# ============================
+# Java / Spring Boot
+# ============================
+*.class
+*.jar
+*.war
+*.ear
+
+# Spring Boot build output
+/build/
+!/src/main/
+/target/
+out/
+
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+gradle-app.setting
+
+# Logs
+*.log
+logs/
+log/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# VS Code
+.vscode/
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Environment / credentials
+.env
+application-dev.yml
+application-prod.yml
+application.properties
+
+# Node / frontend (if present)
+node_modules/
+dist/
+npm-debug.log
+yarn-error.log
+
+# Others
+*.swp
+*.tmp
+*.bak
+*.backup
